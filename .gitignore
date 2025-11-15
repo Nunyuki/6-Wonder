@@ -1,0 +1,7 @@
+.idea/
+target/
+.iml
+.classpath
+.project
+/bin/
+hs_err_*
